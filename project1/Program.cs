@@ -27,15 +27,6 @@ namespace project1
             }
             Console.WriteLine(g);
 
-            int[] r = { 2, 4, 7, 8, 6 };
-            static bool odd(int[] r)
-            {
-                foreach (int d in r)
-                {
-                    if (d/2 != 0)
-                        return true;
-                }
-            }
         }
     }
 
